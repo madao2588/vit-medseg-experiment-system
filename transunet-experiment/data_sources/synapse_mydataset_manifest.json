@@ -1,0 +1,1512 @@
+{
+  "generated_at_utc": "2026-06-01T06:06:00+00:00",
+  "source_project": {
+    "name": "Multi-Atlas Labeling Beyond the Cranial Vault",
+    "entity_id": "syn3193805",
+    "url": "https://www.synapse.org/Synapse:syn3193805"
+  },
+  "paper_dataset_name": "MyDataset",
+  "paper_local_dirs": [
+    "data/MyDataset/averaged-training-images",
+    "data/MyDataset/averaged-training-labels",
+    "data/MyDataset/averaged-testing-images"
+  ],
+  "paper_split": {
+    "labeled_image_volumes": 83,
+    "labeled_label_volumes": 83,
+    "unlabeled_test_volumes": 72,
+    "train_cases": 66,
+    "validation_cases": 17,
+    "foreground_train_slices": 704,
+    "seed": 2026
+  },
+  "folders": [
+    {
+      "key": "averaged_training_images",
+      "paper_dir": "averaged-training-images",
+      "entity_id": "syn10285054",
+      "expected_count_from_paper": 83,
+      "role": "labeled training images",
+      "synapse_name": "averaged-training-images",
+      "parent_id": "syn3193805",
+      "url": "https://www.synapse.org/Synapse:syn10285054",
+      "total_child_count": 83,
+      "children": [
+        {
+          "name": "DET0000101_avg.nii.gz",
+          "entity_id": "syn10285152",
+          "url": "https://www.synapse.org/Synapse:syn10285152",
+          "version_number": 1
+        },
+        {
+          "name": "DET0000201_avg.nii.gz",
+          "entity_id": "syn10285154",
+          "url": "https://www.synapse.org/Synapse:syn10285154",
+          "version_number": 1
+        },
+        {
+          "name": "DET0000801_avg.nii.gz",
+          "entity_id": "syn10285147",
+          "url": "https://www.synapse.org/Synapse:syn10285147",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001101_avg.nii.gz",
+          "entity_id": "syn10285183",
+          "url": "https://www.synapse.org/Synapse:syn10285183",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001201_avg.nii.gz",
+          "entity_id": "syn10285173",
+          "url": "https://www.synapse.org/Synapse:syn10285173",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001301_avg.nii.gz",
+          "entity_id": "syn10285169",
+          "url": "https://www.synapse.org/Synapse:syn10285169",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001401_avg.nii.gz",
+          "entity_id": "syn10285158",
+          "url": "https://www.synapse.org/Synapse:syn10285158",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001501_avg.nii.gz",
+          "entity_id": "syn10285160",
+          "url": "https://www.synapse.org/Synapse:syn10285160",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001601_avg.nii.gz",
+          "entity_id": "syn10285165",
+          "url": "https://www.synapse.org/Synapse:syn10285165",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001701_avg.nii.gz",
+          "entity_id": "syn10285162",
+          "url": "https://www.synapse.org/Synapse:syn10285162",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001801_avg.nii.gz",
+          "entity_id": "syn10285192",
+          "url": "https://www.synapse.org/Synapse:syn10285192",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002001_avg.nii.gz",
+          "entity_id": "syn10285149",
+          "url": "https://www.synapse.org/Synapse:syn10285149",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002401_avg.nii.gz",
+          "entity_id": "syn10285139",
+          "url": "https://www.synapse.org/Synapse:syn10285139",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002501_avg.nii.gz",
+          "entity_id": "syn10285141",
+          "url": "https://www.synapse.org/Synapse:syn10285141",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002601_avg.nii.gz",
+          "entity_id": "syn10285145",
+          "url": "https://www.synapse.org/Synapse:syn10285145",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002701_avg.nii.gz",
+          "entity_id": "syn10285143",
+          "url": "https://www.synapse.org/Synapse:syn10285143",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002801_avg.nii.gz",
+          "entity_id": "syn10285156",
+          "url": "https://www.synapse.org/Synapse:syn10285156",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003101_avg.nii.gz",
+          "entity_id": "syn10285186",
+          "url": "https://www.synapse.org/Synapse:syn10285186",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003201_avg.nii.gz",
+          "entity_id": "syn10285190",
+          "url": "https://www.synapse.org/Synapse:syn10285190",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003301_avg.nii.gz",
+          "entity_id": "syn10285188",
+          "url": "https://www.synapse.org/Synapse:syn10285188",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003401_avg.nii.gz",
+          "entity_id": "syn10285197",
+          "url": "https://www.synapse.org/Synapse:syn10285197",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003501_avg.nii.gz",
+          "entity_id": "syn10285200",
+          "url": "https://www.synapse.org/Synapse:syn10285200",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003601_avg.nii.gz",
+          "entity_id": "syn10285194",
+          "url": "https://www.synapse.org/Synapse:syn10285194",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003801_avg.nii.gz",
+          "entity_id": "syn10285177",
+          "url": "https://www.synapse.org/Synapse:syn10285177",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003901_avg.nii.gz",
+          "entity_id": "syn10285167",
+          "url": "https://www.synapse.org/Synapse:syn10285167",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004001_avg.nii.gz",
+          "entity_id": "syn10285171",
+          "url": "https://www.synapse.org/Synapse:syn10285171",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004101_avg.nii.gz",
+          "entity_id": "syn10285175",
+          "url": "https://www.synapse.org/Synapse:syn10285175",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004201_avg.nii.gz",
+          "entity_id": "syn10285181",
+          "url": "https://www.synapse.org/Synapse:syn10285181",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004301_avg.nii.gz",
+          "entity_id": "syn10285179",
+          "url": "https://www.synapse.org/Synapse:syn10285179",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004401_avg.nii.gz",
+          "entity_id": "syn10285085",
+          "url": "https://www.synapse.org/Synapse:syn10285085",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004601_avg.nii.gz",
+          "entity_id": "syn10285083",
+          "url": "https://www.synapse.org/Synapse:syn10285083",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004701_avg.nii.gz",
+          "entity_id": "syn10285081",
+          "url": "https://www.synapse.org/Synapse:syn10285081",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004801_avg.nii.gz",
+          "entity_id": "syn10285109",
+          "url": "https://www.synapse.org/Synapse:syn10285109",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004901_avg.nii.gz",
+          "entity_id": "syn10285107",
+          "url": "https://www.synapse.org/Synapse:syn10285107",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005001_avg.nii.gz",
+          "entity_id": "syn10285065",
+          "url": "https://www.synapse.org/Synapse:syn10285065",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005101_avg.nii.gz",
+          "entity_id": "syn10285066",
+          "url": "https://www.synapse.org/Synapse:syn10285066",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005201_avg.nii.gz",
+          "entity_id": "syn10285064",
+          "url": "https://www.synapse.org/Synapse:syn10285064",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005401_avg.nii.gz",
+          "entity_id": "syn10285070",
+          "url": "https://www.synapse.org/Synapse:syn10285070",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005601_avg.nii.gz",
+          "entity_id": "syn10285077",
+          "url": "https://www.synapse.org/Synapse:syn10285077",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005701_avg.nii.gz",
+          "entity_id": "syn10285075",
+          "url": "https://www.synapse.org/Synapse:syn10285075",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005801_avg.nii.gz",
+          "entity_id": "syn10285061",
+          "url": "https://www.synapse.org/Synapse:syn10285061",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005901_avg.nii.gz",
+          "entity_id": "syn10285060",
+          "url": "https://www.synapse.org/Synapse:syn10285060",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006001_avg.nii.gz",
+          "entity_id": "syn10285114",
+          "url": "https://www.synapse.org/Synapse:syn10285114",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006101_avg.nii.gz",
+          "entity_id": "syn10285116",
+          "url": "https://www.synapse.org/Synapse:syn10285116",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006201_avg.nii.gz",
+          "entity_id": "syn10285111",
+          "url": "https://www.synapse.org/Synapse:syn10285111",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006301_avg.nii.gz",
+          "entity_id": "syn10285103",
+          "url": "https://www.synapse.org/Synapse:syn10285103",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006401_avg.nii.gz",
+          "entity_id": "syn10285122",
+          "url": "https://www.synapse.org/Synapse:syn10285122",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006501_avg.nii.gz",
+          "entity_id": "syn10285133",
+          "url": "https://www.synapse.org/Synapse:syn10285133",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007101_avg.nii.gz",
+          "entity_id": "syn10285058",
+          "url": "https://www.synapse.org/Synapse:syn10285058",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008801_avg.nii.gz",
+          "entity_id": "syn10285074",
+          "url": "https://www.synapse.org/Synapse:syn10285074",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008901_avg.nii.gz",
+          "entity_id": "syn10285078",
+          "url": "https://www.synapse.org/Synapse:syn10285078",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009001_avg.nii.gz",
+          "entity_id": "syn10285129",
+          "url": "https://www.synapse.org/Synapse:syn10285129",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009301_avg.nii.gz",
+          "entity_id": "syn10285137",
+          "url": "https://www.synapse.org/Synapse:syn10285137",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010601_avg.nii.gz",
+          "entity_id": "syn10285084",
+          "url": "https://www.synapse.org/Synapse:syn10285084",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014101_avg.nii.gz",
+          "entity_id": "syn10285063",
+          "url": "https://www.synapse.org/Synapse:syn10285063",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014201_avg.nii.gz",
+          "entity_id": "syn10285068",
+          "url": "https://www.synapse.org/Synapse:syn10285068",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015201_avg.nii.gz",
+          "entity_id": "syn10285093",
+          "url": "https://www.synapse.org/Synapse:syn10285093",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015401_avg.nii.gz",
+          "entity_id": "syn10285080",
+          "url": "https://www.synapse.org/Synapse:syn10285080",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015601_avg.nii.gz",
+          "entity_id": "syn10285089",
+          "url": "https://www.synapse.org/Synapse:syn10285089",
+          "version_number": 1
+        },
+        {
+          "name": "DET0016101_avg.nii.gz",
+          "entity_id": "syn10285062",
+          "url": "https://www.synapse.org/Synapse:syn10285062",
+          "version_number": 1
+        },
+        {
+          "name": "DET0021501_avg.nii.gz",
+          "entity_id": "syn10285118",
+          "url": "https://www.synapse.org/Synapse:syn10285118",
+          "version_number": 1
+        },
+        {
+          "name": "DET0021701_avg.nii.gz",
+          "entity_id": "syn10285101",
+          "url": "https://www.synapse.org/Synapse:syn10285101",
+          "version_number": 1
+        },
+        {
+          "name": "DET0024401_avg.nii.gz",
+          "entity_id": "syn10285105",
+          "url": "https://www.synapse.org/Synapse:syn10285105",
+          "version_number": 1
+        },
+        {
+          "name": "DET0026901_avg.nii.gz",
+          "entity_id": "syn10285124",
+          "url": "https://www.synapse.org/Synapse:syn10285124",
+          "version_number": 1
+        },
+        {
+          "name": "DET0028301_avg.nii.gz",
+          "entity_id": "syn10285067",
+          "url": "https://www.synapse.org/Synapse:syn10285067",
+          "version_number": 1
+        },
+        {
+          "name": "DET0028601_avg.nii.gz",
+          "entity_id": "syn10285071",
+          "url": "https://www.synapse.org/Synapse:syn10285071",
+          "version_number": 1
+        },
+        {
+          "name": "DET0028801_avg.nii.gz",
+          "entity_id": "syn10285057",
+          "url": "https://www.synapse.org/Synapse:syn10285057",
+          "version_number": 1
+        },
+        {
+          "name": "DET0029001_avg.nii.gz",
+          "entity_id": "syn10285099",
+          "url": "https://www.synapse.org/Synapse:syn10285099",
+          "version_number": 1
+        },
+        {
+          "name": "DET0030901_avg.nii.gz",
+          "entity_id": "syn10285087",
+          "url": "https://www.synapse.org/Synapse:syn10285087",
+          "version_number": 1
+        },
+        {
+          "name": "DET0035501_avg.nii.gz",
+          "entity_id": "syn10285120",
+          "url": "https://www.synapse.org/Synapse:syn10285120",
+          "version_number": 1
+        },
+        {
+          "name": "DET0037101_avg.nii.gz",
+          "entity_id": "syn10285090",
+          "url": "https://www.synapse.org/Synapse:syn10285090",
+          "version_number": 1
+        },
+        {
+          "name": "DET0039401_avg.nii.gz",
+          "entity_id": "syn10285073",
+          "url": "https://www.synapse.org/Synapse:syn10285073",
+          "version_number": 1
+        },
+        {
+          "name": "DET0039501_avg.nii.gz",
+          "entity_id": "syn10285069",
+          "url": "https://www.synapse.org/Synapse:syn10285069",
+          "version_number": 1
+        },
+        {
+          "name": "DET0040001_avg.nii.gz",
+          "entity_id": "syn10285126",
+          "url": "https://www.synapse.org/Synapse:syn10285126",
+          "version_number": 1
+        },
+        {
+          "name": "DET0040101_avg.nii.gz",
+          "entity_id": "syn10285131",
+          "url": "https://www.synapse.org/Synapse:syn10285131",
+          "version_number": 1
+        },
+        {
+          "name": "DET0040201_avg.nii.gz",
+          "entity_id": "syn10285135",
+          "url": "https://www.synapse.org/Synapse:syn10285135",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042001_avg.nii.gz",
+          "entity_id": "syn10285088",
+          "url": "https://www.synapse.org/Synapse:syn10285088",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042401_avg.nii.gz",
+          "entity_id": "syn10285092",
+          "url": "https://www.synapse.org/Synapse:syn10285092",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042501_avg.nii.gz",
+          "entity_id": "syn10285095",
+          "url": "https://www.synapse.org/Synapse:syn10285095",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042601_avg.nii.gz",
+          "entity_id": "syn10285097",
+          "url": "https://www.synapse.org/Synapse:syn10285097",
+          "version_number": 1
+        },
+        {
+          "name": "DET0043101_avg.nii.gz",
+          "entity_id": "syn10285072",
+          "url": "https://www.synapse.org/Synapse:syn10285072",
+          "version_number": 1
+        },
+        {
+          "name": "DET0043201_avg.nii.gz",
+          "entity_id": "syn10285079",
+          "url": "https://www.synapse.org/Synapse:syn10285079",
+          "version_number": 1
+        },
+        {
+          "name": "DET0044601_avg.nii.gz",
+          "entity_id": "syn10285059",
+          "url": "https://www.synapse.org/Synapse:syn10285059",
+          "version_number": 1
+        }
+      ]
+    },
+    {
+      "key": "averaged_training_labels",
+      "paper_dir": "averaged-training-labels",
+      "entity_id": "syn10285076",
+      "expected_count_from_paper": 83,
+      "role": "labeled training masks",
+      "synapse_name": "averaged-training-labels",
+      "parent_id": "syn3193805",
+      "url": "https://www.synapse.org/Synapse:syn10285076",
+      "total_child_count": 83,
+      "children": [
+        {
+          "name": "DET0000101_avg_seg.nii.gz",
+          "entity_id": "syn10285224",
+          "url": "https://www.synapse.org/Synapse:syn10285224",
+          "version_number": 1
+        },
+        {
+          "name": "DET0000201_avg_seg.nii.gz",
+          "entity_id": "syn10285211",
+          "url": "https://www.synapse.org/Synapse:syn10285211",
+          "version_number": 1
+        },
+        {
+          "name": "DET0000801_avg_seg.nii.gz",
+          "entity_id": "syn10285138",
+          "url": "https://www.synapse.org/Synapse:syn10285138",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001101_avg_seg.nii.gz",
+          "entity_id": "syn10285206",
+          "url": "https://www.synapse.org/Synapse:syn10285206",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001201_avg_seg.nii.gz",
+          "entity_id": "syn10285172",
+          "url": "https://www.synapse.org/Synapse:syn10285172",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001301_avg_seg.nii.gz",
+          "entity_id": "syn10285185",
+          "url": "https://www.synapse.org/Synapse:syn10285185",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001401_avg_seg.nii.gz",
+          "entity_id": "syn10285225",
+          "url": "https://www.synapse.org/Synapse:syn10285225",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001501_avg_seg.nii.gz",
+          "entity_id": "syn10285221",
+          "url": "https://www.synapse.org/Synapse:syn10285221",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001601_avg_seg.nii.gz",
+          "entity_id": "syn10285215",
+          "url": "https://www.synapse.org/Synapse:syn10285215",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001701_avg_seg.nii.gz",
+          "entity_id": "syn10285209",
+          "url": "https://www.synapse.org/Synapse:syn10285209",
+          "version_number": 1
+        },
+        {
+          "name": "DET0001801_avg_seg.nii.gz",
+          "entity_id": "syn10285096",
+          "url": "https://www.synapse.org/Synapse:syn10285096",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002001_avg_seg.nii.gz",
+          "entity_id": "syn10285164",
+          "url": "https://www.synapse.org/Synapse:syn10285164",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002401_avg_seg.nii.gz",
+          "entity_id": "syn10285123",
+          "url": "https://www.synapse.org/Synapse:syn10285123",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002501_avg_seg.nii.gz",
+          "entity_id": "syn10285128",
+          "url": "https://www.synapse.org/Synapse:syn10285128",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002601_avg_seg.nii.gz",
+          "entity_id": "syn10285098",
+          "url": "https://www.synapse.org/Synapse:syn10285098",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002701_avg_seg.nii.gz",
+          "entity_id": "syn10285104",
+          "url": "https://www.synapse.org/Synapse:syn10285104",
+          "version_number": 1
+        },
+        {
+          "name": "DET0002801_avg_seg.nii.gz",
+          "entity_id": "syn10285216",
+          "url": "https://www.synapse.org/Synapse:syn10285216",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003101_avg_seg.nii.gz",
+          "entity_id": "syn10285112",
+          "url": "https://www.synapse.org/Synapse:syn10285112",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003201_avg_seg.nii.gz",
+          "entity_id": "syn10285110",
+          "url": "https://www.synapse.org/Synapse:syn10285110",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003301_avg_seg.nii.gz",
+          "entity_id": "syn10285102",
+          "url": "https://www.synapse.org/Synapse:syn10285102",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003401_avg_seg.nii.gz",
+          "entity_id": "syn10285150",
+          "url": "https://www.synapse.org/Synapse:syn10285150",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003501_avg_seg.nii.gz",
+          "entity_id": "syn10285163",
+          "url": "https://www.synapse.org/Synapse:syn10285163",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003601_avg_seg.nii.gz",
+          "entity_id": "syn10285134",
+          "url": "https://www.synapse.org/Synapse:syn10285134",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003801_avg_seg.nii.gz",
+          "entity_id": "syn10285191",
+          "url": "https://www.synapse.org/Synapse:syn10285191",
+          "version_number": 1
+        },
+        {
+          "name": "DET0003901_avg_seg.nii.gz",
+          "entity_id": "syn10285182",
+          "url": "https://www.synapse.org/Synapse:syn10285182",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004001_avg_seg.nii.gz",
+          "entity_id": "syn10285132",
+          "url": "https://www.synapse.org/Synapse:syn10285132",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004101_avg_seg.nii.gz",
+          "entity_id": "syn10285142",
+          "url": "https://www.synapse.org/Synapse:syn10285142",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004201_avg_seg.nii.gz",
+          "entity_id": "syn10285153",
+          "url": "https://www.synapse.org/Synapse:syn10285153",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004301_avg_seg.nii.gz",
+          "entity_id": "syn10285166",
+          "url": "https://www.synapse.org/Synapse:syn10285166",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004401_avg_seg.nii.gz",
+          "entity_id": "syn10285106",
+          "url": "https://www.synapse.org/Synapse:syn10285106",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004601_avg_seg.nii.gz",
+          "entity_id": "syn10285127",
+          "url": "https://www.synapse.org/Synapse:syn10285127",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004701_avg_seg.nii.gz",
+          "entity_id": "syn10285119",
+          "url": "https://www.synapse.org/Synapse:syn10285119",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004801_avg_seg.nii.gz",
+          "entity_id": "syn10285220",
+          "url": "https://www.synapse.org/Synapse:syn10285220",
+          "version_number": 1
+        },
+        {
+          "name": "DET0004901_avg_seg.nii.gz",
+          "entity_id": "syn10285226",
+          "url": "https://www.synapse.org/Synapse:syn10285226",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005001_avg_seg.nii.gz",
+          "entity_id": "syn10285100",
+          "url": "https://www.synapse.org/Synapse:syn10285100",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005101_avg_seg.nii.gz",
+          "entity_id": "syn10285108",
+          "url": "https://www.synapse.org/Synapse:syn10285108",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005201_avg_seg.nii.gz",
+          "entity_id": "syn10285113",
+          "url": "https://www.synapse.org/Synapse:syn10285113",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005401_avg_seg.nii.gz",
+          "entity_id": "syn10285146",
+          "url": "https://www.synapse.org/Synapse:syn10285146",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005601_avg_seg.nii.gz",
+          "entity_id": "syn10285159",
+          "url": "https://www.synapse.org/Synapse:syn10285159",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005701_avg_seg.nii.gz",
+          "entity_id": "syn10285148",
+          "url": "https://www.synapse.org/Synapse:syn10285148",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005801_avg_seg.nii.gz",
+          "entity_id": "syn10285198",
+          "url": "https://www.synapse.org/Synapse:syn10285198",
+          "version_number": 1
+        },
+        {
+          "name": "DET0005901_avg_seg.nii.gz",
+          "entity_id": "syn10285203",
+          "url": "https://www.synapse.org/Synapse:syn10285203",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006001_avg_seg.nii.gz",
+          "entity_id": "syn10285217",
+          "url": "https://www.synapse.org/Synapse:syn10285217",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006101_avg_seg.nii.gz",
+          "entity_id": "syn10285213",
+          "url": "https://www.synapse.org/Synapse:syn10285213",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006201_avg_seg.nii.gz",
+          "entity_id": "syn10285223",
+          "url": "https://www.synapse.org/Synapse:syn10285223",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006301_avg_seg.nii.gz",
+          "entity_id": "syn10285218",
+          "url": "https://www.synapse.org/Synapse:syn10285218",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006401_avg_seg.nii.gz",
+          "entity_id": "syn10285180",
+          "url": "https://www.synapse.org/Synapse:syn10285180",
+          "version_number": 1
+        },
+        {
+          "name": "DET0006501_avg_seg.nii.gz",
+          "entity_id": "syn10285196",
+          "url": "https://www.synapse.org/Synapse:syn10285196",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007101_avg_seg.nii.gz",
+          "entity_id": "syn10285176",
+          "url": "https://www.synapse.org/Synapse:syn10285176",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008801_avg_seg.nii.gz",
+          "entity_id": "syn10285187",
+          "url": "https://www.synapse.org/Synapse:syn10285187",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008901_avg_seg.nii.gz",
+          "entity_id": "syn10285174",
+          "url": "https://www.synapse.org/Synapse:syn10285174",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009001_avg_seg.nii.gz",
+          "entity_id": "syn10285157",
+          "url": "https://www.synapse.org/Synapse:syn10285157",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009301_avg_seg.nii.gz",
+          "entity_id": "syn10285136",
+          "url": "https://www.synapse.org/Synapse:syn10285136",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010601_avg_seg.nii.gz",
+          "entity_id": "syn10285161",
+          "url": "https://www.synapse.org/Synapse:syn10285161",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014101_avg_seg.nii.gz",
+          "entity_id": "syn10285205",
+          "url": "https://www.synapse.org/Synapse:syn10285205",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014201_avg_seg.nii.gz",
+          "entity_id": "syn10285178",
+          "url": "https://www.synapse.org/Synapse:syn10285178",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015201_avg_seg.nii.gz",
+          "entity_id": "syn10285212",
+          "url": "https://www.synapse.org/Synapse:syn10285212",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015401_avg_seg.nii.gz",
+          "entity_id": "syn10285204",
+          "url": "https://www.synapse.org/Synapse:syn10285204",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015601_avg_seg.nii.gz",
+          "entity_id": "syn10285195",
+          "url": "https://www.synapse.org/Synapse:syn10285195",
+          "version_number": 1
+        },
+        {
+          "name": "DET0016101_avg_seg.nii.gz",
+          "entity_id": "syn10285115",
+          "url": "https://www.synapse.org/Synapse:syn10285115",
+          "version_number": 1
+        },
+        {
+          "name": "DET0021501_avg_seg.nii.gz",
+          "entity_id": "syn10285202",
+          "url": "https://www.synapse.org/Synapse:syn10285202",
+          "version_number": 1
+        },
+        {
+          "name": "DET0021701_avg_seg.nii.gz",
+          "entity_id": "syn10285170",
+          "url": "https://www.synapse.org/Synapse:syn10285170",
+          "version_number": 1
+        },
+        {
+          "name": "DET0024401_avg_seg.nii.gz",
+          "entity_id": "syn10285144",
+          "url": "https://www.synapse.org/Synapse:syn10285144",
+          "version_number": 1
+        },
+        {
+          "name": "DET0026901_avg_seg.nii.gz",
+          "entity_id": "syn10285117",
+          "url": "https://www.synapse.org/Synapse:syn10285117",
+          "version_number": 1
+        },
+        {
+          "name": "DET0028301_avg_seg.nii.gz",
+          "entity_id": "syn10285130",
+          "url": "https://www.synapse.org/Synapse:syn10285130",
+          "version_number": 1
+        },
+        {
+          "name": "DET0028601_avg_seg.nii.gz",
+          "entity_id": "syn10285094",
+          "url": "https://www.synapse.org/Synapse:syn10285094",
+          "version_number": 1
+        },
+        {
+          "name": "DET0028801_avg_seg.nii.gz",
+          "entity_id": "syn10285214",
+          "url": "https://www.synapse.org/Synapse:syn10285214",
+          "version_number": 1
+        },
+        {
+          "name": "DET0029001_avg_seg.nii.gz",
+          "entity_id": "syn10285125",
+          "url": "https://www.synapse.org/Synapse:syn10285125",
+          "version_number": 1
+        },
+        {
+          "name": "DET0030901_avg_seg.nii.gz",
+          "entity_id": "syn10285222",
+          "url": "https://www.synapse.org/Synapse:syn10285222",
+          "version_number": 1
+        },
+        {
+          "name": "DET0035501_avg_seg.nii.gz",
+          "entity_id": "syn10285219",
+          "url": "https://www.synapse.org/Synapse:syn10285219",
+          "version_number": 1
+        },
+        {
+          "name": "DET0037101_avg_seg.nii.gz",
+          "entity_id": "syn10285121",
+          "url": "https://www.synapse.org/Synapse:syn10285121",
+          "version_number": 1
+        },
+        {
+          "name": "DET0039401_avg_seg.nii.gz",
+          "entity_id": "syn10285184",
+          "url": "https://www.synapse.org/Synapse:syn10285184",
+          "version_number": 1
+        },
+        {
+          "name": "DET0039501_avg_seg.nii.gz",
+          "entity_id": "syn10285193",
+          "url": "https://www.synapse.org/Synapse:syn10285193",
+          "version_number": 1
+        },
+        {
+          "name": "DET0040001_avg_seg.nii.gz",
+          "entity_id": "syn10285151",
+          "url": "https://www.synapse.org/Synapse:syn10285151",
+          "version_number": 1
+        },
+        {
+          "name": "DET0040101_avg_seg.nii.gz",
+          "entity_id": "syn10285155",
+          "url": "https://www.synapse.org/Synapse:syn10285155",
+          "version_number": 1
+        },
+        {
+          "name": "DET0040201_avg_seg.nii.gz",
+          "entity_id": "syn10285140",
+          "url": "https://www.synapse.org/Synapse:syn10285140",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042001_avg_seg.nii.gz",
+          "entity_id": "syn10285227",
+          "url": "https://www.synapse.org/Synapse:syn10285227",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042401_avg_seg.nii.gz",
+          "entity_id": "syn10285201",
+          "url": "https://www.synapse.org/Synapse:syn10285201",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042501_avg_seg.nii.gz",
+          "entity_id": "syn10285207",
+          "url": "https://www.synapse.org/Synapse:syn10285207",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042601_avg_seg.nii.gz",
+          "entity_id": "syn10285168",
+          "url": "https://www.synapse.org/Synapse:syn10285168",
+          "version_number": 1
+        },
+        {
+          "name": "DET0043101_avg_seg.nii.gz",
+          "entity_id": "syn10285199",
+          "url": "https://www.synapse.org/Synapse:syn10285199",
+          "version_number": 1
+        },
+        {
+          "name": "DET0043201_avg_seg.nii.gz",
+          "entity_id": "syn10285189",
+          "url": "https://www.synapse.org/Synapse:syn10285189",
+          "version_number": 1
+        },
+        {
+          "name": "DET0044601_avg_seg.nii.gz",
+          "entity_id": "syn10285208",
+          "url": "https://www.synapse.org/Synapse:syn10285208",
+          "version_number": 1
+        }
+      ]
+    },
+    {
+      "key": "averaged_testing_images",
+      "paper_dir": "averaged-testing-images",
+      "entity_id": "syn10284975",
+      "expected_count_from_paper": 72,
+      "role": "unlabeled testing images",
+      "synapse_name": "averaged-testing-images",
+      "parent_id": "syn3193805",
+      "url": "https://www.synapse.org/Synapse:syn10284975",
+      "total_child_count": 72,
+      "children": [
+        {
+          "name": "DET0000301_avg.nii.gz",
+          "entity_id": "syn10285043",
+          "url": "https://www.synapse.org/Synapse:syn10285043",
+          "version_number": 1
+        },
+        {
+          "name": "DET0000601_avg.nii.gz",
+          "entity_id": "syn10285041",
+          "url": "https://www.synapse.org/Synapse:syn10285041",
+          "version_number": 1
+        },
+        {
+          "name": "DET0000701_avg.nii.gz",
+          "entity_id": "syn10285042",
+          "url": "https://www.synapse.org/Synapse:syn10285042",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007301_avg.nii.gz",
+          "entity_id": "syn10285044",
+          "url": "https://www.synapse.org/Synapse:syn10285044",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007401_avg.nii.gz",
+          "entity_id": "syn10285046",
+          "url": "https://www.synapse.org/Synapse:syn10285046",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007501_avg.nii.gz",
+          "entity_id": "syn10285045",
+          "url": "https://www.synapse.org/Synapse:syn10285045",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007601_avg.nii.gz",
+          "entity_id": "syn10285047",
+          "url": "https://www.synapse.org/Synapse:syn10285047",
+          "version_number": 1
+        },
+        {
+          "name": "DET0007801_avg.nii.gz",
+          "entity_id": "syn10285035",
+          "url": "https://www.synapse.org/Synapse:syn10285035",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008301_avg.nii.gz",
+          "entity_id": "syn10285040",
+          "url": "https://www.synapse.org/Synapse:syn10285040",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008501_avg.nii.gz",
+          "entity_id": "syn10285039",
+          "url": "https://www.synapse.org/Synapse:syn10285039",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008601_avg.nii.gz",
+          "entity_id": "syn10285038",
+          "url": "https://www.synapse.org/Synapse:syn10285038",
+          "version_number": 1
+        },
+        {
+          "name": "DET0008701_avg.nii.gz",
+          "entity_id": "syn10285037",
+          "url": "https://www.synapse.org/Synapse:syn10285037",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009101_avg.nii.gz",
+          "entity_id": "syn10285016",
+          "url": "https://www.synapse.org/Synapse:syn10285016",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009401_avg.nii.gz",
+          "entity_id": "syn10285018",
+          "url": "https://www.synapse.org/Synapse:syn10285018",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009501_avg.nii.gz",
+          "entity_id": "syn10285020",
+          "url": "https://www.synapse.org/Synapse:syn10285020",
+          "version_number": 1
+        },
+        {
+          "name": "DET0009701_avg.nii.gz",
+          "entity_id": "syn10285022",
+          "url": "https://www.synapse.org/Synapse:syn10285022",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010001_avg.nii.gz",
+          "entity_id": "syn10285026",
+          "url": "https://www.synapse.org/Synapse:syn10285026",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010201_avg.nii.gz",
+          "entity_id": "syn10285025",
+          "url": "https://www.synapse.org/Synapse:syn10285025",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010401_avg.nii.gz",
+          "entity_id": "syn10285028",
+          "url": "https://www.synapse.org/Synapse:syn10285028",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010501_avg.nii.gz",
+          "entity_id": "syn10285027",
+          "url": "https://www.synapse.org/Synapse:syn10285027",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010701_avg.nii.gz",
+          "entity_id": "syn10285029",
+          "url": "https://www.synapse.org/Synapse:syn10285029",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010801_avg.nii.gz",
+          "entity_id": "syn10285021",
+          "url": "https://www.synapse.org/Synapse:syn10285021",
+          "version_number": 1
+        },
+        {
+          "name": "DET0010901_avg.nii.gz",
+          "entity_id": "syn10285024",
+          "url": "https://www.synapse.org/Synapse:syn10285024",
+          "version_number": 1
+        },
+        {
+          "name": "DET0011201_avg.nii.gz",
+          "entity_id": "syn10285034",
+          "url": "https://www.synapse.org/Synapse:syn10285034",
+          "version_number": 1
+        },
+        {
+          "name": "DET0011301_avg.nii.gz",
+          "entity_id": "syn10285036",
+          "url": "https://www.synapse.org/Synapse:syn10285036",
+          "version_number": 1
+        },
+        {
+          "name": "DET0011401_avg.nii.gz",
+          "entity_id": "syn10285033",
+          "url": "https://www.synapse.org/Synapse:syn10285033",
+          "version_number": 1
+        },
+        {
+          "name": "DET0011501_avg.nii.gz",
+          "entity_id": "syn10285032",
+          "url": "https://www.synapse.org/Synapse:syn10285032",
+          "version_number": 1
+        },
+        {
+          "name": "DET0011601_avg.nii.gz",
+          "entity_id": "syn10285030",
+          "url": "https://www.synapse.org/Synapse:syn10285030",
+          "version_number": 1
+        },
+        {
+          "name": "DET0011701_avg.nii.gz",
+          "entity_id": "syn10285031",
+          "url": "https://www.synapse.org/Synapse:syn10285031",
+          "version_number": 1
+        },
+        {
+          "name": "DET0012001_avg.nii.gz",
+          "entity_id": "syn10285019",
+          "url": "https://www.synapse.org/Synapse:syn10285019",
+          "version_number": 1
+        },
+        {
+          "name": "DET0012101_avg.nii.gz",
+          "entity_id": "syn10285017",
+          "url": "https://www.synapse.org/Synapse:syn10285017",
+          "version_number": 1
+        },
+        {
+          "name": "DET0012201_avg.nii.gz",
+          "entity_id": "syn10285023",
+          "url": "https://www.synapse.org/Synapse:syn10285023",
+          "version_number": 1
+        },
+        {
+          "name": "DET0012401_avg.nii.gz",
+          "entity_id": "syn10284979",
+          "url": "https://www.synapse.org/Synapse:syn10284979",
+          "version_number": 1
+        },
+        {
+          "name": "DET0012501_avg.nii.gz",
+          "entity_id": "syn10284978",
+          "url": "https://www.synapse.org/Synapse:syn10284978",
+          "version_number": 1
+        },
+        {
+          "name": "DET0012901_avg.nii.gz",
+          "entity_id": "syn10284987",
+          "url": "https://www.synapse.org/Synapse:syn10284987",
+          "version_number": 1
+        },
+        {
+          "name": "DET0013001_avg.nii.gz",
+          "entity_id": "syn10285011",
+          "url": "https://www.synapse.org/Synapse:syn10285011",
+          "version_number": 1
+        },
+        {
+          "name": "DET0013101_avg.nii.gz",
+          "entity_id": "syn10285008",
+          "url": "https://www.synapse.org/Synapse:syn10285008",
+          "version_number": 1
+        },
+        {
+          "name": "DET0013301_avg.nii.gz",
+          "entity_id": "syn10285007",
+          "url": "https://www.synapse.org/Synapse:syn10285007",
+          "version_number": 1
+        },
+        {
+          "name": "DET0013401_avg.nii.gz",
+          "entity_id": "syn10285012",
+          "url": "https://www.synapse.org/Synapse:syn10285012",
+          "version_number": 1
+        },
+        {
+          "name": "DET0013801_avg.nii.gz",
+          "entity_id": "syn10285004",
+          "url": "https://www.synapse.org/Synapse:syn10285004",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014001_avg.nii.gz",
+          "entity_id": "syn10285005",
+          "url": "https://www.synapse.org/Synapse:syn10285005",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014401_avg.nii.gz",
+          "entity_id": "syn10284998",
+          "url": "https://www.synapse.org/Synapse:syn10284998",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014501_avg.nii.gz",
+          "entity_id": "syn10284997",
+          "url": "https://www.synapse.org/Synapse:syn10284997",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014601_avg.nii.gz",
+          "entity_id": "syn10285000",
+          "url": "https://www.synapse.org/Synapse:syn10285000",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014701_avg.nii.gz",
+          "entity_id": "syn10285002",
+          "url": "https://www.synapse.org/Synapse:syn10285002",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014801_avg.nii.gz",
+          "entity_id": "syn10285009",
+          "url": "https://www.synapse.org/Synapse:syn10285009",
+          "version_number": 1
+        },
+        {
+          "name": "DET0014901_avg.nii.gz",
+          "entity_id": "syn10285010",
+          "url": "https://www.synapse.org/Synapse:syn10285010",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015001_avg.nii.gz",
+          "entity_id": "syn10284986",
+          "url": "https://www.synapse.org/Synapse:syn10284986",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015101_avg.nii.gz",
+          "entity_id": "syn10284984",
+          "url": "https://www.synapse.org/Synapse:syn10284984",
+          "version_number": 1
+        },
+        {
+          "name": "DET0015501_avg.nii.gz",
+          "entity_id": "syn10284994",
+          "url": "https://www.synapse.org/Synapse:syn10284994",
+          "version_number": 1
+        },
+        {
+          "name": "DET0019401_avg.nii.gz",
+          "entity_id": "syn10285006",
+          "url": "https://www.synapse.org/Synapse:syn10285006",
+          "version_number": 1
+        },
+        {
+          "name": "DET0020201_avg.nii.gz",
+          "entity_id": "syn10285013",
+          "url": "https://www.synapse.org/Synapse:syn10285013",
+          "version_number": 1
+        },
+        {
+          "name": "DET0021401_avg.nii.gz",
+          "entity_id": "syn10284983",
+          "url": "https://www.synapse.org/Synapse:syn10284983",
+          "version_number": 1
+        },
+        {
+          "name": "DET0024301_avg.nii.gz",
+          "entity_id": "syn10284981",
+          "url": "https://www.synapse.org/Synapse:syn10284981",
+          "version_number": 1
+        },
+        {
+          "name": "DET0025001_avg.nii.gz",
+          "entity_id": "syn10285014",
+          "url": "https://www.synapse.org/Synapse:syn10285014",
+          "version_number": 1
+        },
+        {
+          "name": "DET0026201_avg.nii.gz",
+          "entity_id": "syn10284992",
+          "url": "https://www.synapse.org/Synapse:syn10284992",
+          "version_number": 1
+        },
+        {
+          "name": "DET0026601_avg.nii.gz",
+          "entity_id": "syn10284989",
+          "url": "https://www.synapse.org/Synapse:syn10284989",
+          "version_number": 1
+        },
+        {
+          "name": "DET0026701_avg.nii.gz",
+          "entity_id": "syn10284990",
+          "url": "https://www.synapse.org/Synapse:syn10284990",
+          "version_number": 1
+        },
+        {
+          "name": "DET0027601_avg.nii.gz",
+          "entity_id": "syn10285003",
+          "url": "https://www.synapse.org/Synapse:syn10285003",
+          "version_number": 1
+        },
+        {
+          "name": "DET0029201_avg.nii.gz",
+          "entity_id": "syn10284991",
+          "url": "https://www.synapse.org/Synapse:syn10284991",
+          "version_number": 1
+        },
+        {
+          "name": "DET0029301_avg.nii.gz",
+          "entity_id": "syn10284988",
+          "url": "https://www.synapse.org/Synapse:syn10284988",
+          "version_number": 1
+        },
+        {
+          "name": "DET0029601_avg.nii.gz",
+          "entity_id": "syn10284993",
+          "url": "https://www.synapse.org/Synapse:syn10284993",
+          "version_number": 1
+        },
+        {
+          "name": "DET0029901_avg.nii.gz",
+          "entity_id": "syn10284982",
+          "url": "https://www.synapse.org/Synapse:syn10284982",
+          "version_number": 1
+        },
+        {
+          "name": "DET0030301_avg.nii.gz",
+          "entity_id": "syn10284980",
+          "url": "https://www.synapse.org/Synapse:syn10284980",
+          "version_number": 1
+        },
+        {
+          "name": "DET0035301_avg.nii.gz",
+          "entity_id": "syn10284977",
+          "url": "https://www.synapse.org/Synapse:syn10284977",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042201_avg.nii.gz",
+          "entity_id": "syn10284995",
+          "url": "https://www.synapse.org/Synapse:syn10284995",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042301_avg.nii.gz",
+          "entity_id": "syn10284996",
+          "url": "https://www.synapse.org/Synapse:syn10284996",
+          "version_number": 1
+        },
+        {
+          "name": "DET0042701_avg.nii.gz",
+          "entity_id": "syn10284985",
+          "url": "https://www.synapse.org/Synapse:syn10284985",
+          "version_number": 1
+        },
+        {
+          "name": "DET0043001_avg.nii.gz",
+          "entity_id": "syn10285001",
+          "url": "https://www.synapse.org/Synapse:syn10285001",
+          "version_number": 1
+        },
+        {
+          "name": "DET0043301_avg.nii.gz",
+          "entity_id": "syn10284999",
+          "url": "https://www.synapse.org/Synapse:syn10284999",
+          "version_number": 1
+        },
+        {
+          "name": "DET0044001_avg.nii.gz",
+          "entity_id": "syn10285015",
+          "url": "https://www.synapse.org/Synapse:syn10285015",
+          "version_number": 1
+        },
+        {
+          "name": "DET0044901_avg.nii.gz",
+          "entity_id": "syn10284976",
+          "url": "https://www.synapse.org/Synapse:syn10284976",
+          "version_number": 1
+        }
+      ]
+    }
+  ],
+  "training_pairing": {
+    "image_count": 83,
+    "label_count": 83,
+    "paired_case_count": 83,
+    "missing_labels": [],
+    "missing_images": [],
+    "sample_paired_case_ids": [
+      "DET0000101",
+      "DET0000201",
+      "DET0000801",
+      "DET0001101",
+      "DET0001201",
+      "DET0001301",
+      "DET0001401",
+      "DET0001501",
+      "DET0001601",
+      "DET0001701"
+    ]
+  },
+  "download_note": "File metadata is public through the Synapse REST API. File download may require a Synapse account, project access, and acceptance of the data terms."
+}

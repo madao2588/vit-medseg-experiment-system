@@ -1,0 +1,36 @@
+{
+  "dataset": "OfficialSynapse",
+  "source": "Beckschen/TransUNet README Google Drive project folder",
+  "archive": "work\\datasets\\TransUNetDrive\\project_TransUNet.zip",
+  "archive_size_bytes": 983123674,
+  "prepared_root": "work\\datasets\\TransUNetDrive\\prepared",
+  "train_npz": 2211,
+  "test_h5": 12,
+  "lists": [
+    "all.lst",
+    "test_vol.txt",
+    "train.txt"
+  ],
+  "classes_including_background": 9,
+  "inspect_dataset_status": "ok",
+  "smoke_test": {
+    "status": "ok",
+    "sample": "work\\datasets\\TransUNetDrive\\prepared\\case0031_slice000.npz",
+    "input_shape": [1, 1, 224, 224],
+    "logits_shape": [1, 9, 224, 224],
+    "model_path": "work\\models\\vit_checkpoint\\imagenet21k\\R50+ViT-B_16.npz",
+    "device": "cpu"
+  },
+  "train_step_smoke_test": {
+    "status": "ok",
+    "sample": "work\\datasets\\TransUNetDrive\\prepared\\case0031_slice006.npz",
+    "input_shape": [1, 1, 224, 224],
+    "label_shape": [1, 224, 224],
+    "logits_shape": [1, 9, 224, 224],
+    "loss": 2.52909255027771,
+    "parameter_delta_mean_abs": 5.760557542089373e-08,
+    "model_path": "work\\models\\vit_checkpoint\\imagenet21k\\R50+ViT-B_16.npz",
+    "device": "cpu"
+  },
+  "note": "Official TransUNet Synapse/BTCV preprocessed package; not the thesis MyDataset raw Synapse Cranial Vault dataset."
+}

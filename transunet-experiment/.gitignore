@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+third_party/
+data/
+model/
+runs/
+work/
+*.pth
+*.pt
+*.ckpt
+*.npz

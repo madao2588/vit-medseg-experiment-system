@@ -1,0 +1,12 @@
+[project]
+name = "vit-medseg-lab"
+version = "1.0.0"
+description = "Medical image segmentation experiment management and evaluation toolkit."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+vit-medseg-lab = "vit_medseg_lab.cli:main"
+
+[tool.unittest]
+testpaths = ["tests"]

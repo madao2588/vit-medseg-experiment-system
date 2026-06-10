@@ -1,0 +1,27 @@
+{
+  "default_profile": "cpu_smoke",
+  "profiles": {
+    "cpu_smoke": {
+      "device": "cpu",
+      "python": "work/venvs/transunet/Scripts/python.exe",
+      "requirements": "requirements-py312-cpu.txt",
+      "dataset_root": "work/datasets/TransUNetDrive/prepared",
+      "list_dir": "work/datasets/TransUNetDrive/prepared/lists",
+      "model_path": "work/models/vit_checkpoint/imagenet21k/R50+ViT-B_16.npz",
+      "num_classes": 9,
+      "purpose": "Current verified local smoke-test profile."
+    },
+    "cuda_smoke": {
+      "device": "cuda",
+      "python": "work/venvs/transunet/Scripts/python.exe",
+      "requirements": "requirements-py312-cuda-torch-cu126.txt",
+      "bootstrap": "scripts/bootstrap_cuda.ps1",
+      "dataset_root": "work/datasets/TransUNetDrive/prepared",
+      "list_dir": "work/datasets/TransUNetDrive/prepared/lists",
+      "model_path": "work/models/vit_checkpoint/imagenet21k/R50+ViT-B_16.npz",
+      "num_classes": 9,
+      "status": "configured_not_executed",
+      "purpose": "Optional CUDA smoke-test profile for one-click dashboard inference/training after installing a CUDA-enabled PyTorch wheel."
+    }
+  }
+}

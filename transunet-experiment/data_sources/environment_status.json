@@ -1,0 +1,22 @@
+{
+  "venv": "work\\venvs\\transunet",
+  "python": "3.12.13",
+  "packages": {
+    "torch": "2.12.0+cu126",
+    "torchvision": "0.27.0+cu126",
+    "torchaudio": "2.11.0+cu126",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "cuda_device": "NVIDIA GeForce RTX 4060",
+    "numpy": "2.4.4",
+    "h5py": "3.16.0",
+    "scipy": "1.17.1",
+    "synapseclient": "4.12.0"
+  },
+  "checks": {
+    "scripts/check_environment.py": "passed",
+    "scripts/inspect_dataset.py on work/datasets/MSD_Heart/prepared": "ok",
+    "scripts/smoke_model_forward.py on R50+ViT-B_16 and MSD Heart": "ok",
+    "scripts/check_cuda.py": "cuda_ready true"
+  }
+}

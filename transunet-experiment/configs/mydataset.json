@@ -1,0 +1,78 @@
+{
+  "MyDataset": {
+    "num_classes": 2,
+    "root_path": "data/MyDataset",
+    "list_dir": "data/MyDataset/lists",
+    "test_volume_path": "data/MyDataset",
+    "pretrained_path": "model/vit_checkpoint/imagenet21k/R50+ViT-B_16.npz",
+    "z_spacing": 1,
+    "image_size": 224,
+    "paper_evidence": {
+      "dataset_source": "Synapse Multi-Atlas Labeling Beyond the Cranial Vault",
+      "source_project_entity": "syn3193805",
+      "raw_labeled_images": 83,
+      "raw_labeled_labels": 83,
+      "raw_unlabeled_test_images": 72,
+      "train_cases": 66,
+      "validation_cases": 17,
+      "train_foreground_slices": 704,
+      "raw_dirs": [
+        "averaged-training-images",
+        "averaged-training-labels",
+        "averaged-testing-images"
+      ],
+      "synapse_entities": {
+        "averaged-training-images": "syn10285054",
+        "averaged-training-labels": "syn10285076",
+        "averaged-testing-images": "syn10284975"
+      },
+      "manifest_path": "data_sources/synapse_mydataset_manifest.json"
+    }
+  },
+  "MSD_Heart": {
+    "num_classes": 2,
+    "root_path": "data/MSD_Heart",
+    "list_dir": "data/MSD_Heart/lists",
+    "test_volume_path": "data/MSD_Heart",
+    "pretrained_path": "model/vit_checkpoint/imagenet21k/R50+ViT-B_16.npz",
+    "z_spacing": 1,
+    "image_size": 224,
+    "paper_evidence": {
+      "dataset_source": "Medical Segmentation Decathlon Task02 Heart",
+      "archive_url": "https://msd-for-monai.s3-us-west-2.amazonaws.com/Task02_Heart.tar",
+      "archive_content_length": 455721472,
+      "target": "left atrium MRI binary segmentation",
+      "effective_train_cases": 20,
+      "train_cases": 16,
+      "validation_cases": 4,
+      "unlabeled_test_cases": 10,
+      "train_foreground_slices": 1087,
+      "validation_case_names": [
+        "la_016",
+        "la_024",
+        "la_010",
+        "la_026"
+      ]
+    }
+  },
+  "OfficialSynapse": {
+    "num_classes": 9,
+    "root_path": "data/OfficialSynapse",
+    "list_dir": "data/OfficialSynapse/lists",
+    "test_volume_path": "data/OfficialSynapse",
+    "pretrained_path": "model/vit_checkpoint/imagenet21k/R50+ViT-B_16.npz",
+    "z_spacing": 1,
+    "image_size": 224,
+    "paper_evidence": {
+      "dataset_source": "Official TransUNet preprocessed Synapse/BTCV package linked from Beckschen/TransUNet README",
+      "archive_name": "project_TransUNet.zip",
+      "archive_size_bytes": 983123674,
+      "local_archive": "work/datasets/TransUNetDrive/project_TransUNet.zip",
+      "prepared_root": "work/datasets/TransUNetDrive/prepared",
+      "train_slices": 2211,
+      "validation_volumes": 12,
+      "classes_including_background": 9,
+      "note": "This is an official TransUNet Synapse/BTCV preprocessed dataset, not the thesis MyDataset Cranial Vault raw NIfTI set."
+    }
+  }
+}
