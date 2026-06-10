@@ -1,30 +1,28 @@
-# Medical Image Segmentation Experiment System
+# 医学图像分割实验系统
 
-This repository contains a local experiment management system and related
-medical image segmentation experiment code.
+本仓库包含医学图像分割实验管理系统，以及与 ViT/TransUNet 风格医学图像分割实验相关的代码、配置、脚本和说明文档。
 
-## Repository Layout
+## 目录结构
 
 ```text
 medseg-system/
-  Local medical image segmentation experiment management and evaluation system.
-  It provides data manifest generation, validation, metric evaluation,
-  experiment logging, model ranking, report export, a local dashboard, and
-  training-task management.
+  医学图像分割实验管理与评估系统。
+  支持数据清单生成、数据校验、指标评估、实验日志、模型排行、
+  报告导出、本地网页工作台和训练任务管理。
 
 transunet-experiment/
-  Rebuilt experiment workspace for ViT/TransUNet-style medical image
-  segmentation experiments, including configs, scripts, network wrappers,
-  dataset reconstruction notes, tests, and third-party boundary notes.
+  ViT/TransUNet 风格医学图像分割实验工作区。
+  包含配置、训练与评估脚本、网络结构封装、数据重建说明、
+  测试和第三方边界说明。
 
 third-party/TransUNet-official-reference/
-  Reference copy used for comparison and restoration notes. It is not claimed
-  as original project code.
+  第三方 TransUNet 参考代码。
+  该目录用于对照和恢复说明，不作为本项目原创代码主张。
 ```
 
-## Quick Start
+## 快速开始
 
-Run the local management system:
+运行本地实验管理系统：
 
 ```powershell
 cd medseg-system
@@ -33,24 +31,22 @@ python -m vit_medseg_lab.cli demo --output-dir work
 python -m vit_medseg_lab.cli serve --directory work --port 8765
 ```
 
-Then open:
+然后在浏览器打开：
 
 ```text
 http://127.0.0.1:8765/dashboard.html
 ```
 
-Run the experiment workspace checks:
+运行实验工作区基础检查：
 
 ```powershell
 cd transunet-experiment
 python -m unittest discover -s tests
 ```
 
-## Notes
+## 注意事项
 
-- Large datasets, model weights, virtual environments, logs, and generated
-  training outputs are intentionally excluded from Git.
-- Public datasets, pretrained weights, deep learning frameworks, and external
-  model algorithms remain subject to their own licenses and terms.
-- The project code here focuses on experiment organization, data preparation,
-  model training orchestration, metric evaluation, comparison, and reporting.
+- 大型数据集、模型权重、虚拟环境、日志和训练输出没有放入 Git。
+- 公开数据集、预训练权重、深度学习框架和外部模型算法仍受各自许可协议和使用条款约束。
+- 本仓库代码重点覆盖实验组织、数据准备、训练任务管理、指标评估、模型对比和报告归档。
+- `third-party/` 目录仅作参考和对照，使用前应自行核对对应上游许可证。
