@@ -1,0 +1,19 @@
+{
+    "run_id":  "transunet_eca_official_synapse_configured",
+    "model_label":  "ECA-TransUNet_R50",
+    "dataset":  "OfficialSynapse",
+    "event_count":  5053,
+    "started_at":  "2026-06-03 09:01:44",
+    "finished_at":  "2026-06-03 11:30:34",
+    "elapsed_seconds":  8930.647,
+    "max_iterations":  50000,
+    "final_iteration":  50000,
+    "max_epochs":  50,
+    "effective_loss":  "ce_dice",
+    "final_loss":  0.02940220758318901,
+    "final_loss_ce":  0.03777257353067398,
+    "final_loss_dice":  0.02103184349834919,
+    "final_lr":  5.9010187706791476E-08,
+    "checkpoint":  "training_runs/transunet_eca_official_synapse_configured/epoch_49.pth (not included in repository)",
+    "repository_note":  "Summary generated from local progress.jsonl. Raw logs, checkpoints, tensorboard events, datasets, and virtual environments are intentionally excluded from Git."
+}

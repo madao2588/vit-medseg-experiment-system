@@ -1,0 +1,19 @@
+{
+    "run_id":  "vnet_baseline_official_synapse_configured",
+    "model_label":  "V-Net baseline",
+    "dataset":  "OfficialSynapse",
+    "event_count":  5053,
+    "started_at":  "2026-06-02 15:43:54",
+    "finished_at":  "2026-06-02 15:55:51",
+    "elapsed_seconds":  717.651,
+    "max_iterations":  50000,
+    "final_iteration":  50000,
+    "max_epochs":  50,
+    "effective_loss":  null,
+    "final_loss":  0.040404051542282104,
+    "final_loss_ce":  0.0,
+    "final_loss_dice":  0.08080810308456421,
+    "final_lr":  null,
+    "checkpoint":  "training_runs/vnet_baseline_official_synapse_configured/epoch_49.pth (not included in repository)",
+    "repository_note":  "Summary generated from local progress.jsonl. Raw logs, checkpoints, tensorboard events, datasets, and virtual environments are intentionally excluded from Git."
+}

@@ -1,0 +1,18 @@
+{
+    "run_id":  "official_synapse_cuda_full",
+    "model_label":  "TransUNet_R50-ViT-B_16",
+    "dataset":  "OfficialSynapse",
+    "checkpoint_count":  5,
+    "checkpoints":  [
+                        "training_runs/official_synapse_cuda_full/epoch_19.pth (not included in repository)",
+                        "training_runs/official_synapse_cuda_full/epoch_29.pth (not included in repository)",
+                        "training_runs/official_synapse_cuda_full/epoch_39.pth (not included in repository)",
+                        "training_runs/official_synapse_cuda_full/epoch_49.pth (not included in repository)",
+                        "training_runs/official_synapse_cuda_full/epoch_9.pth (not included in repository)"
+                    ],
+    "final_checkpoint":  "training_runs/official_synapse_cuda_full/epoch_49.pth (not included in repository)",
+    "stdout_log_bytes":  5972309,
+    "train_log_bytes":  7629039,
+    "final_stdout_line":  "save model to training_runs/official_synapse_cuda_full/epoch_49.pth",
+    "repository_note":  "Summary generated from local training artifacts. Raw logs, checkpoints, tensorboard events, datasets, and virtual environments are intentionally excluded from Git."
+}
